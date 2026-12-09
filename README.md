@@ -25,7 +25,7 @@
   <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 &nbsp;
-<a href="https://drive.google.com/drive/u/0/home">
+<a href="https://drive.google.com/file/d/1rkNq5IrF95Wc4-cVlvGvGrqdtdxGZq76/view?usp=sharing">
   <img src="https://img.shields.io/badge/Resume-10B981?style=for-the-badge&logo=googledocs&logoColor=white" />
 </a>
 
